@@ -1,0 +1,11 @@
+{
+  "name": "inc-prolab-sim-02",
+  "version": "1.0.0",
+  "main": "sim-run-engine.js",
+  "scripts": {
+    "start": "node sim-run-engine.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
